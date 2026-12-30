@@ -2,6 +2,8 @@
 
 [![tests](https://github.com/mekhlua/financial-complaints-chatbot/actions/workflows/tests.yml/badge.svg)](https://github.com/mekhlua/financial-complaints-chatbot/actions/workflows/tests.yml)
 
+**[Try the live demo](https://financial-complaints.streamlit.app)**
+
 Ask a question in plain English and get a short answer built from real customer complaints,
 with the complaints shown as numbered sources.
 
