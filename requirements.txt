@@ -1,0 +1,8 @@
+faiss-cpu==1.16.1
+fastembed==0.10.0
+huggingface-hub==2.8.0
+numpy==2.6.0
+pandas==3.1.2
+pyarrow==26.0.1
+python-dotenv==1.2.5
+streamlit==1.69.0
