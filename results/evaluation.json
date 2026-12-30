@@ -1,0 +1,360 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "rows": [
+    {
+      "question": "Why are people unhappy with Buy Now, Pay Later?",
+      "expected_product": "Buy Now, Pay Later",
+      "right_product_sources": 5,
+      "top_score": 0.47,
+      "answer": "Based on the provided complaint excerpts, customers are unhappy with Buy Now, Pay Later (BNPL) services for the following reasons:\n\n* **Risk of unexpected interest and deferred charges:** One customer noted that automatic payments defaulted to the minimum payment rather than the full amount needed to pay off a 12-month, zero-interest purchase, risking sudden interest charges at the end of the period [1]. \n* **Changes to agreed-upon installment prices:** A customer reported that the company added new prices to installments without prior warning or agreement after claiming orders would be paused, and noted that customer support provided unhelpful, robotic responses [3].\n* **Funds being held for unapproved purchases:** A customer complained that even though their order exceeded the approved amount, the company still took 25% of the purchase cost out of their account for up to a week before declining the purchase, allowing the company to earn interest on the customer's money [4].",
+      "refused_as_off_topic": false,
+      "sources": [
+        {
+          "complaint_id": "6409880",
+          "product": "Buy Now, Pay Later",
+          "chunk": "paid over 12 months without interest. After purchasing I went to setup automatic payments, which default at the minimum payment for the card. Later realizing these automatic payments wouldn't pay off the full purchase over 12 months, and at the end of 12 months I would get hit with sudden interest charges and potentially deferred interest. Things that are marketed as buy now, pay later with [hidden] interest should steer the customer to pay off the full principal over [hidden]"
+        },
+        {
+          "complaint_id": "8015851",
+          "product": "Buy Now, Pay Later",
+          "chunk": "to pay over time with no interest, just a fixed monthly fee. '' Yes I am aware of the Buy Now Pay Later schemes and I am surprised that they don't run a foul of regulations, but then I learned that they do not run a foul because of a problem with the regulation, namely that there is some short-time periods to which truth in lending rules do not apply. And you let them say, \" Chase Pay Over Time"
+        },
+        {
+          "complaint_id": "7200341",
+          "product": "Buy Now, Pay Later",
+          "chunk": "Months later, it is the same thing. They claim to pause these orders but then decide to add new prices into the installments that were never agreed on nor has it even been warned about either. I've spoken to their specialists who have claimed to want to help but they have been no help at all, it's all like robotic-like responses. They tell me to provide them the information, I provide them the information. Several days go by after they"
+        },
+        {
+          "complaint_id": "7051262",
+          "product": "Buy Now, Pay Later",
+          "chunk": "for the first payment before the store processes the purchase. So knowing my order was more than they would approve they took 25 % of the purchase cost out of my account for up to a week. This happened today on [hidden]/23. All they had to do was decline the purchase it wasnt a big deal. However now they spend a week earning interest on my money when they knew they were not going to honor the lending agreement. Bad"
+        },
+        {
+          "complaint_id": "5245471",
+          "product": "Buy Now, Pay Later",
+          "chunk": "earlier why a cheaper order was approved and told me the reason, gave me the paydown amt and blocked the order."
+        }
+      ]
+    },
+    {
+      "question": "What happens when a customer returns something bought with Klarna or Afterpay?",
+      "expected_product": "Buy Now, Pay Later",
+      "right_product_sources": 5,
+      "top_score": 0.67,
+      "answer": "Based on the provided complaint excerpts, when a customer attempts to get a refund or return items bought through Klarna, the following situations can occur:\n\n* **Merchant limitations on refunds:** A store may state that its stores are unable to refund Klarna accounts directly, requiring the customer to provide a card to receive the refund or accept a store gift card [1]. \n* **Disputes over return policies:** Merchants may refuse to honor their return policies by telling Klarna that they do not accept returns, even when their policy states otherwise [2].\n* **Mediation and refund requests:** Customers may contact Klarna multiple times to request refunds when merchants fail to honor return policies [2], and the resolution team may request that the store adjust statements to reflect returned items [1].",
+      "refused_as_off_topic": false,
+      "sources": [
+        {
+          "complaint_id": "8016801",
+          "product": "Buy Now, Pay Later",
+          "chunk": "( [hidden] ). After reviewing your order we can see the order was placed under a dispute, and the Resolution team sent a request to the store, requesting that the statement be adjusted to reflect the returned item. The store responded to the inquiry on [hidden]/2023 stating that their stores are unable to refund Klarna accounts and so you would need to provide a card to receive the refund or you will be provided with a gift card, however, they"
+        },
+        {
+          "complaint_id": "6773717",
+          "product": "Buy Now, Pay Later",
+          "chunk": "I contacted Klarna mutiple times to receive a refund for my orders because the merchant did not honor their 30 day return policy. Which is clear as day on their website. [hidden] They told Klarna they do not accept returns but they do according to their policy. I want both orders refunded."
+        },
+        {
+          "complaint_id": "6780080",
+          "product": "Buy Now, Pay Later",
+          "chunk": "time of purchase. [hidden] stated through an email to dispute it with our bank to get refunded. I did my part to dispute it in a timely manner that is less than 120 days from the time of purchase. As customer paying with a credit, I am relying with full confidence to Klarna as the credit card company of my choice to mediate this issue. But unfortunately, I have been turned down and disappointed by Klarnas decision."
+        },
+        {
+          "complaint_id": "4764206",
+          "product": "Buy Now, Pay Later",
+          "chunk": "this is the cost of the goods you were missing and you do not see the refund on your bank statement please give us a call at your earliest convenience so we can help further. If this is not equal to items you are missing please give us a call to start the dispute process so we can assist you further. Klarna customer service can be reached at ( [hidden] ) [hidden]. We believe this fully addresses any concerns, but"
+        },
+        {
+          "complaint_id": "7575890",
+          "product": "Buy Now, Pay Later",
+          "chunk": "and email not associated with my account with Klarna. Klarna allow merchants to place orders with customers accounts using fictitious emails and purchasers names not associate with the accounts with Klarna. I have requested a full refund to my account and for this lender Klarna to close my account for further use since [hidden]/2023. They have not done so and have submitted charges to my bank for payments after I have asked them to cease all transactions on my debit"
+        }
+      ]
+    },
+    {
+      "question": "Why do customers dispute credit card charges?",
+      "expected_product": "Credit card",
+      "right_product_sources": 5,
+      "top_score": 0.7,
+      "answer": "Based on the provided complaint excerpts, customers dispute credit card charges for the following reasons:\n\n* A charge was placed on their card even though they had already paid it in full [1].\n* A disputed charge was deemed legitimate by the company despite the customer having already paid for it [1].\n* A large, out-of-country purchase that fell outside their normal spending habits was processed and not flagged as suspicious, with the company holding the customer responsible because it was a \"chip\" purchase where the card was handed to a gas attendant [2].\n* Interest charges and fees were applied to every purchase without a grace period, even when the customer made payments prior to making the purchases [3].\n* Past due fees and other charges were assessed on a secured card [4].\n* A merchant failed to provide a refund for returned merchandise, yet the card company still allowed the merchant to charge the card (which the customer considered an unauthorized purchase after changing their card number) [5].",
+      "refused_as_off_topic": false,
+      "sources": [
+        {
+          "complaint_id": "4624744",
+          "product": "Credit card",
+          "chunk": "I paid my card in full. Balance was [hidden]. Dispute people decided that it was a legitimate charge and put it on my card. They refuse to do the simple math and see that the charge was paid and balance was also paid they put it on cause it was legitimate but I had paid it. Customer service agrees with me but dispute with exceptions to 2 individuals also aree.this has gone on for over 4 months and they are"
+        },
+        {
+          "complaint_id": "8020016",
+          "product": "Credit card",
+          "chunk": "fraud because we used our card before and after the charge. I was also told that because the charge was a \" chip '' purchase and that I willingly gave my card to the gas attendant, that we are now responsible for the charge. Chase declined to remove the $1500.00 charge. Chase did not flag the charge as suspicion even though it was a large purchase, out of country, and well outside of our normal purchase habits. They have also"
+        },
+        {
+          "complaint_id": "6377118",
+          "product": "Credit card",
+          "chunk": "large payment on the card to have enough to use with the card as well. Unknown to me, this company has been charging me interest on every purchase without granting any grace period, and even when I made the payment of the amount prior to making the purchase. I wrote to them complaining about the issue and demanding a full refund of all interest charges or fees for purchases made but they refused to correct it. All I was to"
+        },
+        {
+          "complaint_id": "6923976",
+          "product": "Credit card",
+          "chunk": "charge are ridiculous, especially on a secured card where some of the money is mine and not yours! Issues happen and will happen to your consumers. Helping them keep their money on their card without charging these fees should be a priority. You dont have to charge past due fees either - its a choice. Ive been on time except recently and would appreciate my money return to me and the $25.00 credited"
+        },
+        {
+          "complaint_id": "4327323",
+          "product": "Credit card",
+          "chunk": "merchant never gave me a refund for merchandise I returned and I had to pay for it. Im not paying this time because I changed my card number so my card company chase should not have let them charge my card. They should not even have the number. It is an unauthorized purchase."
+        }
+      ]
+    },
+    {
+      "question": "What problems do people have with credit card late fees?",
+      "expected_product": "Credit card",
+      "right_product_sources": 5,
+      "top_score": 0.8,
+      "answer": "Based on the provided complaint excerpts, customers experience several problems regarding credit card late fees:\n\n* **Assessment timing:** Late fees are sometimes assessed on the exact same day that a payment is due [1][2].\n* **Impact on consumers:** Late fees negatively affect consumers, acting as costly mistakes for payments that are only a day or two late, and creating significant added hardship during times of financial precarity [1]. One customer incurred $40 per month in late payment fees totaling over $400, despite making a payment each month [4].\n* **Refusal to waive fees:** Banks and credit card companies frequently refuse or are unwilling to waive late fees, even when customers explain personal circumstances, forgetfulness, or financial hardships such as those caused by COVID-19 [3][4].",
+      "refused_as_off_topic": false,
+      "sources": [
+        {
+          "complaint_id": "6353860",
+          "product": "Credit card",
+          "chunk": "as the same day ) assessing late fees on a customer 's account. As the CFPB points out and concluded in a report from [hidden] of [hidden] \" that the credit card market continues to rely on late fees that negatively affect missions of consumers. For some households, late fees are a costly mistake for payments that may only be a day or two late ; for others, they are significant added hardship during a time of financial precarity. For"
+        },
+        {
+          "complaint_id": "6134604",
+          "product": "Credit card",
+          "chunk": "records in a timely manner. They charged me late fees the SAME DAY MY PAYMENT WAS DUE! Not to mention they offered a statement credit for automatic payments when you first get your card but the system doesnt let you sign up for it and customer service is clueless so they get you again by not having to give any credits for auto pay setups. These banks just [hidden] for fees is ridiculous!"
+        },
+        {
+          "complaint_id": "4022185",
+          "product": "Credit card",
+          "chunk": "and sent me this credit card with misleading terms. I had a late fee that they wouldnt even consider waiving after I told them I forgot to make my payment due to things going on. I guess I wasn't specific enough about the issues I was dealing with."
+        },
+        {
+          "complaint_id": "4418884",
+          "product": "Credit card",
+          "chunk": "they accepted minimum payment, I still had past due which will incur a late fee each month. No waiving of late fees could be approved. I changed the payment amount to $150.00 per month and still incurred late payment fees of $40.00 a month. At this time, I have over $400.00 in late fees even though I have made a payment each month. So frustrating! COVID hit my family hard. I tried to keep my card afloat to replace my"
+        },
+        {
+          "complaint_id": "6460670",
+          "product": "Credit card",
+          "chunk": "a credit card account under an open end consumer credit plan as a late for any purpose."
+        }
+      ]
+    },
+    {
+      "question": "What goes wrong with international money transfers?",
+      "expected_product": "Money transfer",
+      "right_product_sources": 5,
+      "top_score": 0.62,
+      "answer": "Based on the provided complaint excerpts, the following issues can occur with international money transfers:\n\n* **Payment rejection and account suspension:** A provider may reject a payment, suspend the customer's account, and promise a refund to the originating bank [1]. \n* **Requests for explanation:** A provider may contact the customer via email to ask for an explanation regarding the transferred funds [2].\n* **Failure to deliver funds to the recipient:** Funds may fail to reach the recipient's bank account by the expected date, leading the provider to confirm upon investigation that an error may have occurred [3].",
+      "refused_as_off_topic": false,
+      "sources": [
+        {
+          "complaint_id": "4810745",
+          "product": "Money transfer",
+          "chunk": "HI Team, I have made international money transfer through transfer wise ( Membership number : [hidden]. I transfer money from my overseas account of amount $5000.00 on [hidden] ( Reference enclosed ) and ask them send it to my [hidden] account for family maintenance. But they rejected the payment and suspended my account and confirmed me to refund it to origin bank from where funds were received. Since then i am waiting for my funds into my bank account till"
+        },
+        {
+          "complaint_id": "6080773",
+          "product": "Money transfer",
+          "chunk": "Dear Sir/Madam, On [hidden]/2022 I made a money transfer to the company Wise, which operates with [hidden] , in the USA, to be sent to a foreign bank at the value of US $45000.00. This money was expected to be deposited into my own bank account at home. I have used Wise for over several years and never had any problem until this incident. I was contacted by email asking for an explanation on the money what I did and"
+        },
+        {
+          "complaint_id": "7383011",
+          "product": "Money transfer",
+          "chunk": "On [hidden]/23, I made an international transfer of $480.00 using Moneygram to my sisters bank checking account. Per transaction receipt, funds should have been available on [hidden]/23 but the recipient apparently never received the money. On [hidden]/23, I called Moneygram and filed a claim in regards to the funds not being received. On [hidden]/23, Moneygram issued an email stating, After conducting our investigation, we have determined that an error may have in fact occurred with your transaction. Kindly note that"
+        },
+        {
+          "complaint_id": "7025641",
+          "product": "Money transfer",
+          "chunk": "this money. This transfer from my account to that company is not the first time i have done it and never had a problem. the last time i did a wire transfer to the same account it was in [hidden] of this same year two months before with out a problem."
+        },
+        {
+          "complaint_id": "3011066",
+          "product": "Money transfer",
+          "chunk": "even worse to appear right along major banks and making it ok with out any disclaimer to transfer money. US bank should either remove these unknown features for money transfer or make it very clear as how they operate individually with out banks interference, in case of future disputes and issues. I am asking from the bank to take responsibility and issue me $250.00 refund and also pay closer attention to making it clear for their customers about this."
+        }
+      ]
+    },
+    {
+      "question": "How do scammers trick people into sending money?",
+      "expected_product": "Money transfer",
+      "right_product_sources": 4,
+      "top_score": 0.56,
+      "answer": "Based on the provided complaint excerpts, scammers use the following methods to trick people into sending money:\n\n* **Spoof emails:** Scammers send spoof emails pretending to be someone else to promise people money [1].\n* **Fake paychecks:** Scammers send fraudulent paychecks for victims to deposit, and then instruct the victims to send the money to a specific location (represented as \"[hidden]\") before the bank discovers the check is fake, leaving the victim with a negative balance [4].\n* **Fraudulent investment services:** Scammers orchestrate scam operations involving the promotion, marketing, and sale of illegal and fraudulent investment services designed to defraud clients through a cycle of losses [5].",
+      "refused_as_off_topic": false,
+      "sources": [
+        {
+          "complaint_id": "2994738",
+          "product": "Money transfer",
+          "chunk": "Someone promised me money greater than 100 $ but in a spoof email pretending to be someone else."
+        },
+        {
+          "complaint_id": "5600152",
+          "product": "Money transfer",
+          "chunk": "scams Talking to customers about payments and even delaying or stopping payments where there are scam concerns Acting quickly when a scam is reported to it Taking steps to stop fraudsters from opening bank accounts Banks and other Payment Services Providers ( PSPs ) do have a duty to protect customers against the risk of financial loss due to fraud and/or to undertake due diligence on large transactions to guard against money laundering. In broad terms, the starting position at"
+        },
+        {
+          "complaint_id": "7987253",
+          "product": "Buy Now, Pay Later",
+          "chunk": "my money to Affirm, and I can't get the refund or straight answer, and instead keep getting emails to confirm my mailing address which I've now done more than five times over the phone and in email. Still, no refund despite hours trying to talk to them. Feels like they are running a scam to earn interest on other people 's money."
+        },
+        {
+          "complaint_id": "6974988",
+          "product": "Money transfer",
+          "chunk": "Scammers try to send you a paycheck for you to deposit, but the paycheck is a fraudulent one. so in your back, it will show up as + $1000.00 and they will tell you to send it to their \" [hidden] '' so once you send $1000.00, your bank will find out that the paycheck is a fraud and you will be left with - $1000.00. In my case, i used an app to scan the number and it shows"
+        },
+        {
+          "complaint_id": "4961402",
+          "product": "Money transfer",
+          "chunk": "scam operation orchestrated by [hidden] ( the [hidden] ), with the design, development, manufacture, promoting, marketing, distribution, labeling, and/or sale of illegal and outright fraudulent investment services, all of which aim at contributing to the goal of robbing and defrauding clients, through a predetermined cycle of the clients losses to their gains. Money was transferred from my account via bank wire, and through an intermediary named [hidden] in the total amount of [hidden] USD utilizing your services. Additionally, it is"
+        }
+      ]
+    },
+    {
+      "question": "Why can't customers get into or close their savings account?",
+      "expected_product": "Savings account",
+      "right_product_sources": 5,
+      "top_score": 0.69,
+      "answer": "Based on the provided complaint excerpts, customers face issues accessing or closing their savings accounts for the following reasons:\n\n* **Inability to deposit money / funds held:** A customer reported being unable to put money into their savings account and having their money held [1].\n* **Roadblocks during the closing process:** A customer attempting to close a savings account and a small investment account encountered excessive roadblocks that made simply beginning the process unreasonably difficult [2].\n* **Lack of cooperation or hang-ups by staff:** A customer trying to close their savings accounts experienced staff hanging up on them, leading to the belief that the institution will not comply with account closures without pressure from a banking regulator [4]. \n* **Sudden account closures without notice:** A customer reported that their account was closed without notice [5], while another noted a lack of advance notice when savings accounts were being closed [3].\n* **Inability to open accounts:** A customer expressed frustration about not being allowed to open a savings account and having an account closed without an explanation or notice [5].",
+      "refused_as_off_topic": false,
+      "sources": [
+        {
+          "complaint_id": "7145799",
+          "product": "Savings account",
+          "chunk": "so cant put money into saving account. The only reason an account was open was because of the 4.3 % interest rate that was promised. I am tired of having my own money held hostage."
+        },
+        {
+          "complaint_id": "7136583",
+          "product": "Savings account",
+          "chunk": "On [hidden], I attempted to begin the process of closing my savings account, as well as a small investment account that I currently have through the online finance app called Albert. Though that process did not need to be time sensitive, the amount of roadblocks I have encountered in simply beginning has been, I think, beyond what any regulation would consider reasonable in regards to consumer-accessible closing and managing of financial products and accounts. Firstly, my savings account seems to"
+        },
+        {
+          "complaint_id": "5416065",
+          "product": "Savings account",
+          "chunk": "and to notify their customers in advance when such a thing is about to occur - the closing of their savings accounts - instead of no notice..."
+        },
+        {
+          "complaint_id": "7911504",
+          "product": "Savings account",
+          "chunk": "hang up on him '', then they hung up on me and again did not close the savings accounts. At this point in time, I believe they will absolutely not comply with account closure unless they are forced to do so by a banking regulator."
+        },
+        {
+          "complaint_id": "7218398",
+          "product": "Savings account",
+          "chunk": "I WANT TO KNOW WHAT IS GOING ON AND WHY I, A CONSUMER AM NOT ALLOWED TO OPEN A SAVINGS ACCOUNT with MARCUS by GOLDMAN SACHS!!! I WOULD LIKE A RESOLUTION. I WILL ALSO BE SENDING EMAILS AND [hidden] MESSAGES TO THE CEO, COO and other top executives until someone shows some professional courtesy and explains to me why my account was closed WITHOUT NOTICE and WHY it was CLOSED. PLEASE HELP"
+        }
+      ]
+    },
+    {
+      "question": "What do borrowers say about personal loan interest and payments?",
+      "expected_product": "Personal loan",
+      "right_product_sources": 5,
+      "top_score": 0.63,
+      "answer": "Based on the provided complaint excerpts, borrowers state the following about personal loan interest and payments:\n\n* **Interest-only payments and lack of disclosure:** Borrowers report being placed into periods where their monthly payments go entirely toward interest rather than paying down the principal loan amount [2][5]. Furthermore, customers state that lenders do not inform them about this upfront, sometimes representing these terms as \"help\" [2][5].\n* **Lender control over interest allocation:** A borrower questioned whether a lender has the right to dictate how much of a monthly payment is applied toward interest [1].",
+      "refused_as_off_topic": false,
+      "sources": [
+        {
+          "complaint_id": "7154754",
+          "product": "Personal loan",
+          "chunk": "the lender have the right to dictate how much of your monthly payment goes towards interest? Thank you in advance for your assistance."
+        },
+        {
+          "complaint_id": "7770594",
+          "product": "Personal loan",
+          "chunk": "period of paying interest only which they do not tell you upfront since they represent it as help."
+        },
+        {
+          "complaint_id": "6839348",
+          "product": "Personal loan",
+          "chunk": "personal loan? I was not seeking to go further into debt. I was seeking help to get out of debt faster. This is BMO 's Mission Statement : Banking is our personal commitment to helping people at every stage of their financial lives. Where is there commitment to me, a loyal customer for decades? Shameful they can keep changing the rules. Now my credit will take a hit because of the hard inquiry. They hurt my credit and did not"
+        },
+        {
+          "complaint_id": "2420193",
+          "product": "Personal loan",
+          "chunk": "getting loans when they need them because it misleads lenders and everyone about the real pay off amounts of their current debt."
+        },
+        {
+          "complaint_id": "7452183",
+          "product": "Personal loan",
+          "chunk": "that's all I got out of them but they forgot to tell me about the interest loan the interest part of the loan my payments going to interest only it's not going to the loan it's going only to entrance they charging you for interest that's all they doing"
+        }
+      ]
+    },
+    {
+      "question": "Compare the problems with credit cards and personal loans.",
+      "expected_product": "Credit card",
+      "right_product_sources": 3,
+      "top_score": 0.62,
+      "answer": "Based on the provided complaint excerpts, the problems reported with credit cards and personal loans are as follows:\n\n**Credit Cards:**\n* Customers experience anxiety about their financial future and potential consequences related to damaged credit scores, which can lead to difficulties obtaining insurance for assets like homes and cars, as well as finding employment due to credit checks during the hiring process [2].\n* High credit card interest rates make life difficult for consumers trying to live on a day-to-day basis [5].\n* There are issues described as gross overreaches by credit card companies and credit bureaus that affect thousands of people [6].\n\n**Personal Loans:**\n* Personal loans can mislead lenders and others about the true payoff amounts of current debt, making it difficult for people to get loans when they need them [1].\n* Technical issues with apps can occur, such as debit card payment functionality remaining broken for months, requiring insecure and unprofessional manual payments via email [3].\n* Loan amounts can be inconsistent and change constantly, placing borrowers in dire financial situations when they are unable to reborrow the same amounts from the previous week [3]. \n* Despite maintaining 35 years of perfect credit behavior, owning multiple houses outright, and paying off student loans and mortgages early, customers can still face credit score disadvantages compared to people with different credit profiles [4].",
+      "refused_as_off_topic": false,
+      "sources": [
+        {
+          "complaint_id": "2420193",
+          "product": "Personal loan",
+          "chunk": "getting loans when they need them because it misleads lenders and everyone about the real pay off amounts of their current debt."
+        },
+        {
+          "complaint_id": "7874984",
+          "product": "Credit card",
+          "chunk": "am constantly worried about my financial future and the potential consequences of this situation. 4.Difficulty obtaining insurance : With a damaged credit score, I may face difficulties obtaining insurance for my home, car, or other assets. This could further strain my finances and leave me vulnerable to financial setbacks. 5.Difficulty finding employment : A poor credit score could make it difficult to find employment, as many employers conduct credit checks as part of the hiring process. This could limit my"
+        },
+        {
+          "complaint_id": "6756950",
+          "product": "Personal loan",
+          "chunk": "the app. This summer I was trying to make payments using debit card and the functionally was broken for months even though they advertised it.. I had to provide payment info over emails many times to reps so they could run it manually which was completely insecure and unprofessional. 4. [hidden] loan amounts change constantly and are inconsistent, putting borrowers in dyer financial situations when they can not reborrow the same amounts from the previous week. This does not help"
+        },
+        {
+          "complaint_id": "3944936",
+          "product": "Personal loan",
+          "chunk": "than that of most people with higher credit scores because I have no car loan and no mortgage ( and no rent because I own my house outright ). I am still, as I have for the last 35 years, making all of my payments on time. But 35 years of perfect credit behavior, owning three houses outright, having paid off two student loans and three mortgages early ( 2 of which were with Wells Fargo! ) : these factors"
+        },
+        {
+          "complaint_id": "7185205",
+          "product": "Credit card",
+          "chunk": "the local customer that just trying to live day to day basis. My credit card interest is high plus this one it's making our life so difficult. This does not happen at all to any consumers."
+        },
+        {
+          "complaint_id": "6215360",
+          "product": "Credit card",
+          "chunk": "issue is one that CFPB should get directly involved in and correct where it is likely affecting 1,000 's of people every year and it is a gross overreach by credit card companies and the credit bureaus."
+        }
+      ]
+    },
+    {
+      "question": "What is the weather in Addis Ababa today?",
+      "expected_product": null,
+      "right_product_sources": null,
+      "top_score": 0.27,
+      "answer": null,
+      "refused_as_off_topic": true,
+      "sources": [
+        {
+          "complaint_id": "4222901",
+          "product": "Money transfer",
+          "chunk": "Wednesday afternoon and after emails and calls no one will answer me or give a status update."
+        },
+        {
+          "complaint_id": "3761958",
+          "product": "Credit card",
+          "chunk": "a repairman to my home, which took weeks due to Covid restrictions causing the business to be closed, for an estimate."
+        },
+        {
+          "complaint_id": "7582094",
+          "product": "Credit card",
+          "chunk": "after the 90 day period. Today is [hidden] as of this message. I have contacted Regions via their customer service chat and they gave me vague answers on the amount of time ( 60 versus 90 days ) and its very confusing. They then acted like robots when it could show they were typing."
+        },
+        {
+          "complaint_id": "2876138",
+          "product": "Personal loan",
+          "chunk": "thing about it all is that the State of Alabama allows things like this to happen to people in need."
+        },
+        {
+          "complaint_id": "3151215",
+          "product": "Personal loan",
+          "chunk": "that I could be facing this Friday if the government doesn't reach a new budget agreement."
+        }
+      ]
+    }
+  ]
+}
